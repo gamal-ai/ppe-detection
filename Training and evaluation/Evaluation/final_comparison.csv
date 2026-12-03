@@ -1,0 +1,3 @@
+Model,Precision,Recall,F1,mAP@50,mAP@50-95,ms/image,FPS,Params (M),Weights size (MB),Selected
+YOLOv8m,0.9035,0.8536,0.8778,0.8892,0.5052,2843.065,0.352,25.86,52.072,False
+YOLO11m,0.922,0.8532,0.8863,0.9061,0.5106,2768.015,0.361,20.058,40.559,True

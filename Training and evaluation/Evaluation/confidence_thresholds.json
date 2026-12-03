@@ -1,0 +1,13 @@
+{
+  "recommended_conf": 0.5,
+  "uncertain_band_low": 0.3,
+  "per_class_best_conf": {
+    "Person": 0.466,
+    "Vest": 0.306,
+    "Blue Helmet": 0.402,
+    "Red Helmet": 0.348,
+    "White Helmet": 0.379,
+    "Yellow Helmet": 0.517
+  },
+  "note": "Missing detection alone must not be treated as proof of non-compliance."
+}

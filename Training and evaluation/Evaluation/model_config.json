@@ -1,0 +1,22 @@
+{
+  "selected_model": "YOLO11m",
+  "selection_reason": "mAP@50-95 within 0.01 -> chose faster model",
+  "input_size": 960,
+  "evaluated_on_split": "test",
+  "num_classes": 6,
+  "training_args": {
+    "epochs": 100,
+    "batch": 8,
+    "imgsz": 960,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "lr0": 0.01,
+    "patience": 20,
+    "pretrained": true
+  },
+  "speed": {
+    "ms/image": 2768.015,
+    "FPS": 0.361,
+    "Device": "CPU"
+  }
+}
