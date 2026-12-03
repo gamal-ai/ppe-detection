@@ -1,4 +1,5 @@
 # PPE Detection & Monitoring System
+![avatar](figures/ppe_sample.gif)
 
 PPE (Personal Protective Equipment) detection system uses computer vision and AI video analytics to automatically check whether workers are wearing required safety gear in real time. It typically connects to existing cameras or smart sensors in high-risk areas and flags violations without needing constant manual monitoring.---
 
