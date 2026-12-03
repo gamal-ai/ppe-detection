@@ -24,7 +24,6 @@ PPE (Personal Protective Equipment) detection system uses computer vision and AI
 - [Model Evaluation](#-model-evaluation)
 - [Testing](#-testing)
 - [Project Timeline](#-project-timeline)
-- [Limitations](#-limitations)
 - [Future Improvements](#-future-improvements)
 - [Contributors](#-contributors)
 
