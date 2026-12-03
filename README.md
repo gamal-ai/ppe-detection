@@ -74,7 +74,6 @@ The system uses YOLO to detect:
 - Workers (Person).
 - Safety Helmets.
 - Safety Vests.
-- Other supported classes available in the SH17 dataset.
 
 Each detected object includes a bounding box, class label, and confidence score.
 
