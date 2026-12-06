@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+database/*.db
+database/**/*.db-shm
+database/**/*.db-wal
+dataset/raw/
+dataset/processed/
+dataset/**/*.zip
+models/*.pt
+runs/
+outputs/images/*
+outputs/videos/*
+outputs/violations/*
+!outputs/images/.gitkeep
+!outputs/videos/.gitkeep
+!outputs/violations/.gitkeep
+.ipynb_checkpoints/
